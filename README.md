@@ -5,7 +5,7 @@
 I'm currently an undergraduate at Georgia Tech studying computer science! &nbsp;🐝
 
 * 🛠️&nbsp; I enjoy exploring new technologies and building software solutions.
-* 👩🏾‍💻&nbsp; Most of my experience is in full-stack development.
+* 👩🏾‍💻&nbsp; Most of my experience is in full-stack development, with a lean towards creating great user interfaces.
 * 🤝&nbsp; I like collaborating with others on innovative projects.
 
 ## 🔗 &nbsp; Get in Touch
